@@ -57,10 +57,13 @@ println("El valor aproximado de la integral de f(x) entre a="+ a +" y b="+ b + "
 ```
 
 4. Ahora para calcular el error crearemos una función donde recibirá 2 parámetros.
-El primero será el valorOptenido de la función ya realizada en los anteriores pasos y el segundo que será el valorEsperado.
+El primero será el valorOptenido de la función ya realizada en los anteriores pasos y el segundo que será el valorEsperado. Este metodo retornara un _String_ dando un mensaje del resultado deseado. 
 
 ```Scala 
-
+def calError(f1: Double, a: Double): String = {
+  val error = Math.abs(a - f1)
+  "El error es: " + error
+}
 ```
 ### Utilizando Scala para representar las funciones
 5. Luego ya establecida la función, llamaríamos a las funciones en las cuales vamos a utilizar el método Simpson 1/3. Para este punto utilizaremos las siguientes funciones como ejemplo.
