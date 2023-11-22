@@ -121,7 +121,7 @@ $$\int_{1}^{2} \frac{2x + 1}{x^2 + x}dx ≅ 1.09861$$
 val a = 1
 val b = 2
 val f4 = (x: Double) =>  (2*x+1)/(x*x+x) 
- ```
+```
 
 ## Ejemplo 5
 $$\int_{0}^{1} e^xdx ≅ 1.71828$$
@@ -129,6 +129,7 @@ $$\int_{0}^{1} e^xdx ≅ 1.71828$$
 val a = 0
 val b = 1
 val f5 = (x: Double) =>Math.pow(Math.E,x) 
+```
 
 ## Ejemplo 6
 $$\int_{2}^{3} \frac{1}{\sqrt{x - 1}}dx ≅ 0.828427$$
