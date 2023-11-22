@@ -142,6 +142,13 @@ $$\int_{0}^{1} e^xdx ≅ 1.71828$$
 val a = 0
 val b = 1
 val f5 = (x: Double) =>Math.pow(Math.E,x) 
+
+/*IMPLEMENTANDO LAS FUNCIONES CREADAS*/
+
+val integral = integracion(f5, a, b)
+println("El valor aproximado de la integral de f(x) entre a="+ a +" y b="+ b + " es: "+integral)
+//El valor aproximado de la integral de f(x) entre a=0 y b=1 es: 1.7188611518765928
+val error = calError(integral,1.71828)//5.811518765928003E-4
 ```
 
 ## Ejemplo 6
@@ -150,6 +157,14 @@ $$\int_{2}^{3} \frac{1}{\sqrt{x - 1}}dx ≅ 0.828427$$
 val a = 2
 val b = 3
 val f6 = (x: Double) =>  1/Math.sqrt(x - 1) 
+
+/*IMPLEMENTANDO LAS FUNCIONES CREADAS*/
+
+val integral = integracion(f6, a, b)
+println("El valor aproximado de la integral de f(x) entre a="+ a +" y b="+ b + " es: "+integral)
+//El valor aproximado de la integral de f(x) entre a=2 y b=3 es: 0.8288488508162422
+val error = calError(integral,0.828427)//4.2185081624213083E-4
+
  ```
 
 ## Ejemplo 7
@@ -159,6 +174,8 @@ $$\int_{0}^{1} \frac{1}{1 + x^2}dx ≅ 0.785398$$
 val a = 0
 val b = 1
 val f7 = (x : Double) => 1/(1+x*x) 
+
+/*IMPLEMENTANDO LAS FUNCIONES CREADAS*/
 
 val integral = integracion(f7, a, b)//0.7833333333333333
 println("El valor aproximado de la integral de f(x) entre a="+ a +" y b="+ b + " es: "+integral)
