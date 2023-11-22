@@ -89,8 +89,21 @@ val error = calError(integral,0.0)
 ```
 ### Utilizando Scala para representar las funciones
 5. Luego ya establecida la función, llamaríamos a las funciones en las cuales vamos a utilizar el método Simpson 1/3. Para este punto utilizaremos las siguientes funciones como ejemplo.
+* Para las funciones solo llamaremos a los metodos ya creados anteriormente para implementarlos a los ejercicios planteados.
+```Scala 
+def integracion(f: Double => Double, a: Double, b: Double): Double= {
+  val h = b - a
+  val x = (a+b)/2
+  val operacion = h * ((f(a)+ (4*f(x)) + f(b))/6)
+  operacion
+}
 
+def calError(f1: Double, a: Double): String = {
+  val error = Math.abs(a - f1)
+  "El error es: " + error
+}
 
+```
 ## Ejemplo 1
 $$\int_{3}^{5} (-x^2 + 8x - 12) dx ≅ 7.33$$
 ```Scala 
