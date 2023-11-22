@@ -61,7 +61,7 @@ val f1 = (x: Double) =>  - x * x + 8 * x - 12 // 5 ! 3
  ```
 
 ## Ejemplo 2
-$$\int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4)dx ≅ 3.333$$
+$$\int_{0}^{2} 3x^2 dx ≅ 8$$
 ```Scala 
 val f1 = (x: Double) =>  - x * x + 8 * x - 12 // 5 ! 3 
  ```
@@ -73,25 +73,25 @@ val f1 = (x: Double) =>  - x * x + 8 * x - 12 // 5 ! 3
  ```
 
 ## Ejemplo 4
-$$\int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4)dx ≅ 3.333$$
+$$\int_{1}^{2} \frac{2x + 1}{x^2 + x}dx ≅ 1.09861$$
 ```Scala 
 val f1 = (x: Double) =>  - x * x + 8 * x - 12 // 5 ! 3 
  ```
 
 ## Ejemplo 5
-$$\int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4)dx ≅ 3.333$$
+$$\int_{0}^{1} e^xdx ≅ 1.71828$$
 ```Scala 
 val f1 = (x: Double) =>  - x * x + 8 * x - 12 // 5 ! 3 
  ```
 
 ## Ejemplo 6
-$$\int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4)dx ≅ 3.333$$
+$$\int_{2}^{3} \frac{1}{\sqrt{x - 1}}dx ≅ 0.828427$$
 ```Scala 
 val f1 = (x: Double) =>  - x * x + 8 * x - 12 // 5 ! 3 
  ```
 
 ## Ejemplo 7
-$$\int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4)dx ≅ 3.333$$
+$$\int_{0}^{1} \frac{1}{1 + x^2}dx ≅ 0.785398$$
 ```Scala 
 val f1 = (x: Double) =>  - x * x + 8 * x - 12 // 5 ! 3 
  ```
