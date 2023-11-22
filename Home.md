@@ -15,9 +15,12 @@ $x̄ = \frac{a + b}{2}$
 Esta fórmula específica utiliza tres puntos para aproximar la integral, con los coeficientes 1, 4, 1, respectivamente, para los valores de la función en los extremos y en el punto medio del intervalo.
 
 En general, el método de Simpson 1/3 tiende a proporcionar buenas aproximaciones para funciones suaves, pero es importante tener en cuenta que su precisión puede variar según la naturaleza de la función. Para esto se utiliza la formula de error de aproximación.
+
 $$|valorEsperado - valorOptenido|$$
 
-* _Para esta wiki vamos a utilizar el lenguaje de programación scala ya que este lenguaje soporta la programación funcional y reactiva necesaria para la representación de funciones._
+*_Esta formula hace que la aproximación sea mas precisa._
+
+*_Para esta wiki vamos a utilizar el lenguaje de programación scala ya que este lenguaje soporta la programación funcional y reactiva necesaria para la representación de funciones._
 
 ### ¿Cómo se aplica en scala?
 
@@ -49,10 +52,16 @@ def integracion(f: Double => Double, a: Double, b: Double): Double= {
 
 3. En este caso imprimiremos los datos que vamos a presentar. Además de crear un variable para poder ejecutar el mensaje.
 ```Scala 
-val integral = integracion(f, a, b) // funcion y los limites
+val integral = integracion(f, a, b) // función y los limites
 println("El valor aproximado de la integral de f(x) entre a="+ a +" y b="+ b + " es: "+integral)
 ```
-4. Ahora para calcular el error
+
+4. Ahora para calcular el error crearemos una función donde recibirá 2 parámetros.
+El primero será el valorOptenido de la función ya realizada en los anteriores pasos y el segundo que será el valorEsperado.
+
+```Scala 
+
+```
 ### Utilizando Scala para representar las funciones
 5. Luego ya establecida la función, llamaríamos a las funciones en las cuales vamos a utilizar el método Simpson 1/3. Para este punto utilizaremos las siguientes funciones como ejemplo.
 
