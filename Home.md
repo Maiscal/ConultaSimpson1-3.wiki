@@ -6,7 +6,7 @@ El método de Simpson 1/3 es una técnica de integración numérica que aproxima
 
 
 
-$$\int_{a}^{b} f(x) dx ≅ (b − a) \frac{(a) + 4f(x̄) + f(b)}{6}$$
+$$\int_{a}^{b} f(x) dx ≅ (b − a) \frac{f(a) + 4f(x̄) + f(b)}{6}$$
 
 Donde: 
 x̄ corresponde a 
