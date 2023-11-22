@@ -83,3 +83,15 @@ $$\int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4)dx ≅ 3.333$$
 ```Scala 
 val f1 = (x: Double) =>  - x * x + 8 * x - 12 // 5 ! 3 
  ```
+
+## Ejemplo 6
+$$\int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4)dx ≅ 3.333$$
+```Scala 
+val f1 = (x: Double) =>  - x * x + 8 * x - 12 // 5 ! 3 
+ ```
+
+## Ejemplo 7
+$$\int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4)dx ≅ 3.333$$
+```Scala 
+val f1 = (x: Double) =>  - x * x + 8 * x - 12 // 5 ! 3 
+ ```
