@@ -1,7 +1,7 @@
 # Conulta Simpson 1/3 wiki!
 
-### INTRODUCCION 
-## ¿Qué es Simpson 1/3?
+
+### ¿Qué es Simpson 1/3?
 El método de Simpson 1/3 es una técnica de integración numérica que aproxima el área bajo una curva mediante la subdivisión del intervalo de integración en subintervalos pequeños y la aplicación de reglas de parábolas para cada par de subintervalos consecutivos.
 
 
@@ -50,7 +50,7 @@ def integracion(f: Double => Double, a: Double, b: Double): Double= {
 ```Scala
 println("El valor aproximado de la integral de f(x) entre a="+ a +" y b="+ b + " es: "+integral)
 ```
-
+### Utilizando Scala para representar las funciones
 3. Luego ya establecida la función, llamaríamos a las funciones en las cuales vamos a utilizar el metodo Simpson 1/3. Para este punto utilizaremos las siguientes funciones como ejemplo.
 
 
