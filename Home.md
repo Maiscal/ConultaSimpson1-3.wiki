@@ -159,5 +159,10 @@ $$\int_{0}^{1} \frac{1}{1 + x^2}dx ≅ 0.785398$$
 val a = 0
 val b = 1
 val f7 = (x : Double) => 1/(1+x*x) 
+
+val integral = integracion(f7, a, b)//0.7833333333333333
+println("El valor aproximado de la integral de f(x) entre a="+ a +" y b="+ b + " es: "+integral)
+//El valor aproximado de la integral de f(x) entre a=0 y b=1 es: 0.7833333333333333
+val error = calError(integral,0.785398) //0.0020646666666667146
  ```
  
