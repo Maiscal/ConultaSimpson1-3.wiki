@@ -54,10 +54,32 @@ println("El valor aproximado de la integral de f(x) entre a="+ a +" y b="+ b + "
 3. Luego ya establecida la función, llamaríamos a las funciones en las cuales vamos a utilizar el metodo Simpson 1/3. Para este punto utilizaremos las siguientes funciones como ejemplo.
 
 
-
-$\int_{3}^{5} (-x^2 + 8x - 12) dx ≅ 7.33$
+## Ejemplo 1
+$$\int_{3}^{5} (-x^2 + 8x - 12) dx ≅ 7.33$$
 ```Scala 
 val f1 = (x: Double) =>  - x * x + 8 * x - 12 // 5 ! 3 
  ```
 
+## Ejemplo 2
+$$\int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4)dx ≅ 3.333$$
+```Scala 
+val f1 = (x: Double) =>  - x * x + 8 * x - 12 // 5 ! 3 
+ ```
 
+## Ejemplo 3
+$$\int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4)dx ≅ 3.333$$
+```Scala 
+val f1 = (x: Double) =>  - x * x + 8 * x - 12 // 5 ! 3 
+ ```
+
+## Ejemplo 4
+$$\int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4)dx ≅ 3.333$$
+```Scala 
+val f1 = (x: Double) =>  - x * x + 8 * x - 12 // 5 ! 3 
+ ```
+
+## Ejemplo 5
+$$\int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4)dx ≅ 3.333$$
+```Scala 
+val f1 = (x: Double) =>  - x * x + 8 * x - 12 // 5 ! 3 
+ ```
