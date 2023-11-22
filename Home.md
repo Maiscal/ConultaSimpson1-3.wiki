@@ -1,4 +1,4 @@
-# Conulta Simpson 1/3 wiki!
+# Consulta Simpson 1/3 wiki!
 
 
 ### ¿Qué es Simpson 1/3?
@@ -36,7 +36,7 @@ def integracion(f: Double => Double, a: Double, b: Double): Double= {}
   val operacion = h * ((f(a)+ (4*f(x)) + f(b))/6)
   operacion
 ```
-El codigo debería quedar tal que asi.
+El codigo debería quedar tal que asi, implementando el paso 1 y el 2.
 ```scala
 def integracion(f: Double => Double, a: Double, b: Double): Double= {
   val h = b - a
@@ -45,52 +45,62 @@ def integracion(f: Double => Double, a: Double, b: Double): Double= {
   operacion
 }
 ```
-
-4. Damos un mensaje en el cual vamos a presentar el resultado de la aproximación solicitada.
-```Scala
-println("El valor aproximado de la integral de f(x) entre a="+ a +" y b="+ b + " es: "+integral)
-```
 ### Utilizando Scala para representar las funciones
-3. Luego ya establecida la función, llamaríamos a las funciones en las cuales vamos a utilizar el metodo Simpson 1/3. Para este punto utilizaremos las siguientes funciones como ejemplo.
+
+3. Luego ya establecida la función, llamaríamos a las funciones en las cuales vamos a utilizar el método Simpson 1/3. Para este punto utilizaremos las siguientes funciones como ejemplo.
 
 
 ## Ejemplo 1
 $$\int_{3}^{5} (-x^2 + 8x - 12) dx ≅ 7.33$$
 ```Scala 
-val f1 = (x: Double) =>  - x * x + 8 * x - 12 // 5 ! 3 
+val a = 3
+val b = 5
+val f1 = (x: Double) =>  - x * x + 8 * x - 12
  ```
 
 ## Ejemplo 2
 $$\int_{0}^{2} 3x^2 dx ≅ 8$$
 ```Scala 
+val a = 0
+val b = 2
 val f2= (x: Double) =>  3 * (x * x) // 2 ! 0
  ```
 
 ## Ejemplo 3
 $$\int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4)dx ≅ 3.333$$
 ```Scala 
+val a = -1
+val b = 1
 val f3 = (x: Double) => x + 2*(x*x)-(x * x * x)+ 5*(x*x*x*x)  // 1 ! -1
  ```
 
 ## Ejemplo 4
 $$\int_{1}^{2} \frac{2x + 1}{x^2 + x}dx ≅ 1.09861$$
 ```Scala 
+val a = 1
+val b = 2
 val f4 = (x: Double) =>  (2*x+1)/(x*x+x) // 2 ! 1
  ```
 
 ## Ejemplo 5
 $$\int_{0}^{1} e^xdx ≅ 1.71828$$
 ```Scala 
+val a = 0
+val b = 1
 val f5 = (x: Double) =>Math.pow(Math.E,x) // 1 ! 0
  ```
 
 ## Ejemplo 6
 $$\int_{2}^{3} \frac{1}{\sqrt{x - 1}}dx ≅ 0.828427$$
 ```Scala 
+val a = 2
+val b = 3
 val f6 = (x: Double) =>  1/Math.sqrt(x - 1) // 3 ! 2
  ```
 
 ## Ejemplo 7
+val a = 0
+val b = 1
 $$\int_{0}^{1} \frac{1}{1 + x^2}dx ≅ 0.785398$$
 ```Scala 
 val f7 = (x : Double) => 1/(1+x*x) // 1 ! 0
