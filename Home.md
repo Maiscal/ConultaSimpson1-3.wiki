@@ -46,8 +46,13 @@ def integracion(f: Double => Double, a: Double, b: Double): Double= {
 }
 ```
 ### Utilizando Scala para representar las funciones
+3. En este caso imprimiremos los datos que vamos a presentar. Además de crear un variable para poder ejecutar el mensaje.
+```Scala 
+val integral = integracion(f, a, b) // funcion y los limites
+println("El valor aproximado de la integral de f(x) entre a="+ a +" y b="+ b + " es: "+integral)
+```
 
-3. Luego ya establecida la función, llamaríamos a las funciones en las cuales vamos a utilizar el método Simpson 1/3. Para este punto utilizaremos las siguientes funciones como ejemplo.
+4. Luego ya establecida la función, llamaríamos a las funciones en las cuales vamos a utilizar el método Simpson 1/3. Para este punto utilizaremos las siguientes funciones como ejemplo.
 
 
 ## Ejemplo 1
@@ -105,3 +110,4 @@ $$\int_{0}^{1} \frac{1}{1 + x^2}dx ≅ 0.785398$$
 ```Scala 
 val f7 = (x : Double) => 1/(1+x*x) // 1 ! 0
  ```
+4. 
