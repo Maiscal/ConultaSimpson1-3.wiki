@@ -110,6 +110,13 @@ $$\int_{3}^{5} (-x^2 + 8x - 12) dx ≅ 7.33$$
 val a = 3
 val b = 5
 val f1 = (x: Double) =>  - x * x + 8 * x - 12
+
+/*IMPLEMENTANDO LAS FUNCIONES CREADAS*/
+
+val integral = integracion(f1, a, b)
+println("El valor aproximado de la integral de f(x) entre a="+ a +" y b="+ b + " es: "+integral)
+//El valor aproximado de la integral de f(x) entre a=3 y b=5 es: 7.333333333333333
+val error = calError(integral,7.33)//0.0033333333333329662
  ```
 
 ## Ejemplo 2
@@ -118,6 +125,13 @@ $$\int_{0}^{2} 3x^2 dx ≅ 8$$
 val a = 0
 val b = 2
 val f2= (x: Double) =>  3 * (x * x)
+
+/*IMPLEMENTANDO LAS FUNCIONES CREADAS*/
+
+val integral = integracion(f2, a, b)
+println("El valor aproximado de la integral de f(x) entre a="+ a +" y b="+ b + " es: "+integral)
+//El valor aproximado de la integral de f(x) entre a=0 y b=2 es: 8.0
+val error = calError(integral,8.0)//0.0
  ```
 
 ## Ejemplo 3
@@ -126,6 +140,13 @@ $$\int_{-1}^{1} (x + 2x^2 - x^3 + 5x^4)dx ≅ 3.333$$
 val a = -1
 val b = 1
 val f3 = (x: Double) => x + 2*(x*x)-(x * x * x)+ 5*(x*x*x*x) 
+
+/*IMPLEMENTANDO LAS FUNCIONES CREADAS*/
+
+val integral = integracion(f3, a, b)
+println("El valor aproximado de la integral de f(x) entre a="+ a +" y b="+ b + " es: "+integral)
+//El valor aproximado de la integral de f(x) entre a=-1 y b=1 es: 4.666666666666667
+val error = calError(integral,3.333)//1.3336666666666668
  ```
 
 ## Ejemplo 4
@@ -134,6 +155,13 @@ $$\int_{1}^{2} \frac{2x + 1}{x^2 + x}dx ≅ 1.09861$$
 val a = 1
 val b = 2
 val f4 = (x: Double) =>  (2*x+1)/(x*x+x) 
+
+/*IMPLEMENTANDO LAS FUNCIONES CREADAS*/
+
+val integral = integracion(f4, a, b)
+println("El valor aproximado de la integral de f(x) entre a="+ a +" y b="+ b + " es: "+integral)
+//El valor aproximado de la integral de f(x) entre a=1 y b=2 es: 1.0999999999999999
+val error = calError(integral,1.09861)//0.0013899999999997803
 ```
 
 ## Ejemplo 5
