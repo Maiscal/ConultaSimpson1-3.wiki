@@ -102,8 +102,8 @@ def calError(f1: Double, a: Double): String = {
   val error = Math.abs(a - f1)
   "El error es: " + error
 }
-
 ```
+# ## 
 ## Ejemplo 1
 $$\int_{3}^{5} (-x^2 + 8x - 12) dx ≅ 7.33$$
 ```Scala 
