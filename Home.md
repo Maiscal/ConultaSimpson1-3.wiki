@@ -50,5 +50,14 @@ def integracion(f: Double => Double, a: Double, b: Double): Double= {
 ```Scala
 println("El valor aproximado de la integral de f(x) entre a="+ a +" y b="+ b + " es: "+integral)
 ```
-3. Luego ya establecida la función, llamaríamos a las funciones en las cuales vamos a utilizar el metodo Simpson 1/3
+
+3. Luego ya establecida la función, llamaríamos a las funciones en las cuales vamos a utilizar el metodo Simpson 1/3. Para este punto utilizaremos las siguientes funciones como ejemplo.
+
+
+
+$\int_{3}^{5} (-x^2 + 8x - 12) dx ≅ 7.33$
+```Scala 
+val f1 = (x: Double) =>  - x * x + 8 * x - 12 // 5 ! 3 
+ ```
+
 
